@@ -1,0 +1,2 @@
+Task 1 - in task one we need to find a factorial of a given number. which we know is 1*2*....(n-1)*(n), where n is the provided number. To calculate it we will use for loop and set the range from 1 to n+1 , and the multiply the numbers throught the range.
+Task 2 - in task two we are asked to calculate sqrt, log and sine of the given number. Which is pretty straightforwark when  we use th math module. these function are already defined and present in the math module , we will just use them and then print the result in the desired format.
